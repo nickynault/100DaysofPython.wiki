@@ -1,0 +1,1 @@
+Welcome to the 100DaysofPython wiki! Here I will be explaining (quickly) what each day has in store, what concepts were used, and my rating of how difficult it was for me. Hope this can provide some context, guidance when looking about the days, and can help me look back on what I've learned!
