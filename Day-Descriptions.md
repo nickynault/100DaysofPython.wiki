@@ -1,0 +1,99 @@
+Day 1- Band Name Generator: printing, string manipulation, code intelligence, input function, variables, naming conventions.       1/10
+Day 2- Tip Calculator: primitive data types, type error/checking/conversion, math operations, number manipulation, f-strings.      1/10
+Day 3- Love Calculator: if/else, nested if/else, multiple if statements in succession, logical operators.                          1/10
+Day 4- Rock Paper Scissors: random module, understand the offset, appending items to lists, index errors, nested lists.            1/10
+Day 5- Password Generator: for loop, range function, fizz buzz.                                                                    2/10
+Day 6- Escaping the Maze: reeborg, functions, indentation, while loops.                                                            1/10
+Day 7- Hangman: flow charts, random choices, user entry and checking it to an answer, ASCII art.                                   1/10
+Day 8- Caesar Cipher: functions with inputs, positional vs keyword arguments, encryption, decryption, UE, reorganizing code.       1/10
+Day 9- Secret Auction: dictionaries, nesting lists AND dicts.                                                                      1/10
+Day 10- Calculator: functions with outputs, multiple return values, docstrings, print vs return, while loops/flags/recursion.      1/10
+Day 11- Blackjack: capstone, so we used everything previously mentioned.                                                           3/10
+Day 12- Number Guessing: local vs global scope, modifying global variables, constants.                                             1/10
+Day 13- Debugging: debug quick guide - describe the issue, reproduce the bug, eval each line, fix errors, utilize print().         1/10
+Day 14- Higher Lower: previous methods.                                                                                            2/10
+Day 15- Coffee Machine: local install, reuse methods.                                                                              3/10
+Day 16- OOP Coffee Machine: OOP, classes, objects, attributes, accessing through classes, packages, PyPi, calling methods.         2/10
+Day 17- Quiz Project: create own class, constructors, __init__, adding methods to a class, create list from data, Open TriviaDB.   3/10
+Day 18- Hirst Painting: turtle, screen, penup(), forward(), setheading(), random walk, random RGB, spirograph, image grabbing.     4/10
+Day 19- Turtle Race & Etch-A-Sketch: higher order functions, event listeners, object state, instances, turtle coordinates.         3/10
+Day 20&21- Snake: keypress, screen setup, inheritance, detect collisions, slice lists, tuples.                                     2/10
+Day 22- Pong: screen setup, classes, collision, bounce logic, score keeping, game over, speed increases.                           1/10
+Day 23- Turtle Crossing: constant turtle movement, turtle recursion.                                                               1/10
+Day 24- Mail Merge: high scoring, read and write files, relative & absolute file paths, open files, 'with' & 'as'.                 1/10
+Day 25- US States Game: image coordinate writing, dataframes, reading and creating CSVs, data analysis.                            1/10
+Day 26- NATO Alphabet: list comprehension, dictionary comprehension, iterating over Pandas dataframe.                              3/10
+Day 27-
+Day 28-
+Day 29-
+Day 30-
+Day 31-
+Day 32-
+Day 33-
+Day 34-
+Day 35-
+Day 36-
+Day 37-
+Day 38-
+Day 39-
+Day 40-
+Day 41-
+Day 42-
+Day 43-
+Day 44-
+Day 45-
+Day 46-
+Day 47-
+Day 48-
+Day 49-
+Day 50-
+Day 51-
+Day 52-
+Day 53-
+Day 54-
+Day 55-
+Day 56-
+Day 57-
+Day 58-
+Day 59-
+Day 60-
+Day 61-
+Day 62-
+Day 63-
+Day 64-
+Day 65-
+Day 66-
+Day 67-
+Day 68-
+Day 69-
+Day 70-
+Day 71-
+Day 72-
+Day 73-
+Day 74-
+Day 75-
+Day 76-
+Day 77-
+Day 78-
+Day 79-
+Day 80-
+Day 81-
+Day 82-
+Day 83-
+Day 84-
+Day 85-
+Day 86-
+Day 87-
+Day 88-
+Day 89-
+Day 90-
+Day 91-
+Day 92-
+Day 93-
+Day 94-
+Day 95-
+Day 96-
+Day 97-
+Day 98-
+Day 99-
+Day 100-
