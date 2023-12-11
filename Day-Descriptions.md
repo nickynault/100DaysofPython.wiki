@@ -24,7 +24,7 @@
 * **Day 25- US States Game:** image coordinate writing, dataframes, reading and creating CSVs, data analysis.                            1/10
 * **Day 26- NATO Alphabet:** list comprehension, dictionary comprehension, iterating over Pandas dataframe.                              3/10
 * **Day 27- Mile to Kilometers:** tkinter, args, kwargs, buttons/entry/setting component options, radiobuttons, scales, pack/place/grid  5/10
-* **Day 28-**
+* **Day 28- Pomodoro Timer:** images in tkinter, canvas widget, dynamic typing                                                           1/10
 * **Day 29-**
 * **Day 30-**
 * **Day 31-**
