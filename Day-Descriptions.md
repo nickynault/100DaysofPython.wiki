@@ -26,11 +26,11 @@
 * **Day 27- Mile to Kilometers:** tkinter, args, kwargs, buttons/entry/setting component options, radiobuttons, scales, pack/place/grid  5/10
 * **Day 28- Pomodoro Timer:** images in tkinter, canvas widget, dynamic typing                                                           1/10
 * **Day 29&30- Password Manager:** images with canvas, columnspan, dialog and popups in tkinter, JSON files, error handling, exceptions  2/10
-* **Day 31-**
-* **Day 32-**
-* **Day 33-**
-* **Day 34-**
-* **Day 35-**
+* **Day 31-Flash Card App:** UI with tkinter, saving progress, csv practice                                                              3/10
+* **Day 32-Automated Bday Wisher:** send emails via smtp, datetime, over-time emails, accessing APIs                                     3/10
+* **Day 33-ISS Overhead Notifier:** ISS, API endpoints and making API calls, HTTP codes, exceptions and JSON data, Kanye quote app       4/10
+* **Day 34-Trivia:** unescaping HTML entities, class based tkinter UI, python typing, type hints and arrows                              3/10
+* **Day 35-Rain App/API Learning:** API Auth, API keys, sending SMS via Twilio API, PythonAnywhere, environment variables, hide API keys 4/10
 * **Day 36-**
 * **Day 37-**
 * **Day 38-**
