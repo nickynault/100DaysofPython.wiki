@@ -31,7 +31,7 @@
 * **Day 33-ISS Overhead Notifier:** ISS, API endpoints and making API calls, HTTP codes, exceptions and JSON data, Kanye quote app       4/10
 * **Day 34-Trivia:** unescaping HTML entities, class based tkinter UI, python typing, type hints and arrows                              3/10
 * **Day 35-RainCheck:** API Auth, API keys, sending SMS via Twilio API, PythonAnywhere, environment variables, hide API keys 4/10
-* **Day 36-**
+* **Day 36-StockTradingNewsAlert:** more SMS, stock market data, accessing news articles
 * **Day 37-**
 * **Day 38-**
 * **Day 39-**
