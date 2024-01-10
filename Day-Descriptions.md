@@ -30,9 +30,9 @@
 * **Day 32-Automated Bday Wisher:** send emails via smtp, datetime, over-time emails, accessing APIs                                     3/10
 * **Day 33-ISS Overhead Notifier:** ISS, API endpoints and making API calls, HTTP codes, exceptions and JSON data, Kanye quote app       4/10
 * **Day 34-Trivia:** unescaping HTML entities, class based tkinter UI, python typing, type hints and arrows                              3/10
-* **Day 35-RainCheck:** API Auth, API keys, sending SMS via Twilio API, PythonAnywhere, environment variables, hide API keys 4/10
-* **Day 36-StockTradingNewsAlert:** more SMS, stock market data, accessing news articles
-* **Day 37-**
+* **Day 35-RainCheck:** API Auth, API keys, sending SMS via Twilio API, PythonAnywhere, environment variables, hide API keys             4/10
+* **Day 36-StockTradingNewsAlert:** more SMS, stock market data, accessing news articles                                                 1/10
+* **Day 37-HabitTracker:** HTTP post requests, adv auth using HTTP header, Pixel, autofill dates using strftime                          3/10
 * **Day 38-**
 * **Day 39-**
 * **Day 40-**
