@@ -33,7 +33,7 @@
 * **Day 35-RainCheck:** API Auth, API keys, sending SMS via Twilio API, PythonAnywhere, environment variables, hide API keys             4/10
 * **Day 36-StockTradingNewsAlert:** more SMS, stock market data, accessing news articles                                                 1/10
 * **Day 37-HabitTracker:** HTTP post requests, adv auth using HTTP header, Pixel, autofill dates using strftime                          3/10
-* **Day 38-**
+* **Day 38-GoogleSheetsWorkout:** google spreadsheet, API credentials, natural language queries, Sheety and Sheety API                   4/10
 * **Day 39-**
 * **Day 40-**
 * **Day 41-**
