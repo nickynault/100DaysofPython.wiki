@@ -34,8 +34,7 @@
 * **Day 36-StockTradingNewsAlert:** more SMS, stock market data, accessing news articles                                                 1/10
 * **Day 37-HabitTracker:** HTTP post requests, adv auth using HTTP header, Pixel, autofill dates using strftime                          3/10
 * **Day 38-GoogleSheetsWorkout:** google spreadsheet, API credentials, natural language queries, Sheety and Sheety API                   4/10
-* **Day 39-**
-* **Day 40-**
+* **Day 39&40-FlightCapstone:** read/write to google sheet, flight data API, OOP, classes, etc.                                          5/10
 * **Day 41-**
 * **Day 42-**
 * **Day 43-**
