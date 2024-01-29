@@ -35,7 +35,7 @@
 * **Day 37-HabitTracker:** HTTP post requests, adv auth using HTTP header, Pixel, autofill dates using strftime                          3/10
 * **Day 38-GoogleSheetsWorkout:** google spreadsheet, API credentials, natural language queries, Sheety and Sheety API                   4/10
 * **Day 39&40-FlightCapstone:** read/write to google sheet, flight data API, OOP, classes, etc.                                          5/10
-* **Day 41-**
+* **Day 41-MovieRanking:** HTML, headings, self closing tags, paragraphs, VSCode and extensions                                          1/10
 * **Day 42-**
 * **Day 43-**
 * **Day 44-**
