@@ -40,7 +40,7 @@
 * **Day 43-ColorVocabWebsite:** CSS, CSS selectors                                                                                       1/10
 * **Day 44-MotivationalPosterWebsite:** CSS colors, font properties, inspecting CSS, CSS box model, margin, padding, border              1/10
 * **Day 45-100MoviesWebsite:** parsing HTML, Beautiful Soup, ethics, web scraping                                                        2/10
-* **Day 46-**
+* **Day 46-SpotifyMusicalTimeMachine** webscraping, Spotify auth, playlists                                                              3/10
 * **Day 47-**
 * **Day 48-**
 * **Day 49-**
