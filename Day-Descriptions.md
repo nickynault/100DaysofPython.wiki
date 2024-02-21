@@ -43,7 +43,7 @@
 * **Day 46-SpotifyMusicalTimeMachine:** webscraping, Spotify auth, playlists                                                             3/10
 * **Day 47-AmazonPriceTracker:** Amazon API, BeautifulSoup, requests                                                                     2/10
 * **Day 48-Day48-SeleniumWebdriver:** Selenium, scraping, forms, buttons, automated game bot                                             4/10
-* **Day 49-**
+* **Day 49-LinkedInProject:** LinkedIn, automation, selenium, filling in boxes, selecting options, form submission                       3/10
 * **Day 50-**
 * **Day 51-**
 * **Day 52-**
