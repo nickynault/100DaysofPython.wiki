@@ -47,7 +47,7 @@
 * **Day 50-TinderSwiper:** Tinder, automation, selenium, clicking                                                                        2/10
 * **Day 51-TwitterReportBot:** Twitter, automation, get internet speeds, classes, fill in boxes                                          4/10
 * **Day 52-InstagramFollowerBot:** Instagram, credentials, classes, fill in boxes, automation                                            4/10
-* **Day 53-**
+* **Day 53-DataEntryAutomation:** data entry, automation, web scraping, capstone                                                         5/10
 * **Day 54-**
 * **Day 55-**
 * **Day 56-**
