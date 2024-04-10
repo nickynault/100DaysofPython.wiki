@@ -48,7 +48,7 @@
 * **Day 51-TwitterReportBot:** Twitter, automation, get internet speeds, classes, fill in boxes                                          4/10
 * **Day 52-InstagramFollowerBot:** Instagram, credentials, classes, fill in boxes, automation                                            4/10
 * **Day 53-DataEntryAutomation:** data entry, automation, web scraping, capstone                                                         5/10
-* **Day 54-**
+* **Day 54-PythonDecorator:** backend web dev, web servers with Flask, command line, __name__ and __main__, @ syntax, nesting funcs      4/10
 * **Day 55-**
 * **Day 56-**
 * **Day 57-**
